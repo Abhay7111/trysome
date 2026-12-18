@@ -5,7 +5,7 @@ const isNetlifyProduction = import.meta.env.PROD
 
 export const API_ORIGIN = isLocalDevelopment
   ? 'http://localhost:3000'
-  : 'https://tweet-n853.onrender.com';
+  : 'https://trysome.onrender.com/';
 
 export const API_BASE_URL = isNetlifyProduction
   ? '/api'
