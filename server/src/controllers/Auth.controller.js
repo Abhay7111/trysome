@@ -11,7 +11,7 @@ function getAuthCookieOptions(req) {
     return {
         httpOnly: true,
         secure: true,
-        sameSite: none
+        sameSite: 'none'
     };
 }
 
