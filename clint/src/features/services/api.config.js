@@ -4,8 +4,8 @@ const isNetlifyProduction = import.meta.env.PROD
   && window.location.hostname === 'abhay7111-tweeter.netlify.app';
 
 export const API_ORIGIN = isLocalDevelopment
-  ? 'http://localhost:3000'
-  : 'https://trysome.onrender.com';
+  ? 'https://trysome.onrender.com'
+  : 'http://localhost:3000';
 
 export const API_BASE_URL = isNetlifyProduction
   ? '/api'
