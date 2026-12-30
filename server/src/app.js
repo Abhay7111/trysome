@@ -15,7 +15,7 @@ const NotificationRoute = require('./routes/notification.route')
 app.use(express.json())
 app.use(cookieParser())
 app.use(cors({
-    origin: corsOrigin,
+    origin: {'https://abhay7111-tweet.netlify.app' : 'http://localhost:5173'},
     credentials: true
 }))
 app.use('/api/auth', AuthRoute)
