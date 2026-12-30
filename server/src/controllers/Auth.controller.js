@@ -10,8 +10,8 @@ function getAuthCookieOptions(req) {
     const isSecure = req.secure || forwardedProto === 'https';
     return {
         httpOnly: true,
-        secure: isSecure,
-        sameSite: isSecure ? 'none' : 'lax'
+        secure: true,
+        sameSite: none
     };
 }
 
